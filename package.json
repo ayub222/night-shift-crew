@@ -1,0 +1,20 @@
+{
+  "name": "night-shift-crew",
+  "version": "1.0.0",
+  "description": "Omega agent crew that does boring dev chores overnight and leaves a morning report",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/crew.mjs",
+    "test": "node --test",
+    "demo": "RUN_HOURS=0.01 CYCLE_MS=2000 node src/crew.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@future-agi/omega-core": "^1.9.0",
+    "@future-agi/omega-memory": "^1.9.0",
+    "@future-agi/omega-sdk": "^1.9.0"
+  },
+  "type": "module"
+}
