@@ -38,4 +38,8 @@ Start `npm run demo`, kill it mid-sleep (Ctrl-C / kill), start it again:
 it resumes at the next cycle from `runs/state.json` instead of starting over.
 
 ## Tools used
+
 Tirion (build), Omega (runtime), SonarQube Cloud (quality gate), Node.js 22+.
+## License
+
+MIT — see [LICENSE](LICENSE).
